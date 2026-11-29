@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:09:22.303650+00:00",
+  "updated_at": "2026-11-29T22:29:21.028658+00:00",
   "store_id": "5053574",
   "count": 245,
   "products": [
@@ -1493,7 +1493,6 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1581-a2009dae593a464d3617913097984995-1024-1024.jpg",
       "sizes": [
-        "1",
         "4"
       ],
       "colors": [
@@ -4401,8 +4400,7 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28306-43954be26c4a3ee42417867103788510-1024-1024.jpg",
       "sizes": [
         "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
         {
