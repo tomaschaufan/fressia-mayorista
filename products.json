@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:57:28.732252+00:00",
+  "updated_at": "2026-11-30T15:05:08.517008+00:00",
   "store_id": "5053574",
   "count": 245,
   "products": [
@@ -10,8 +10,16 @@
       "description": "",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_68on5268on5268on-197dd16d1538c8a15617958088444701-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
+      "sizes": [
+        "1",
+        "2"
+      ],
+      "colors": [
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        }
+      ],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -26,9 +34,30 @@
       "description": "",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_xgtlxnxgtlxnxgtl-60ba370cbdd93aa3b317958090590978-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
-      "categories": [],
+      "sizes": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "colors": [
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
       "url": "https://fressia.net/productos/bikini-muna-l6gkc/",
       "position": 9999
     },
@@ -98,7 +127,10 @@
           "hex": "#1a1a1a"
         }
       ],
-      "categories": [],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
       "url": "https://fressia.net/productos/bikini-nerida-1hjzp/",
       "position": 9999
     },
@@ -1433,6 +1465,8 @@
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1781-35f638f438fc2236fb17913095150638-1024-1024.jpg",
       "sizes": [
+        "1",
+        "2",
         "3",
         "4",
         "5",
