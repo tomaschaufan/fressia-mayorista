@@ -1,15 +1,116 @@
 {
-  "updated_at": "2026-11-30T15:05:08.517008+00:00",
+  "updated_at": "2026-12-02T04:00:25.057417+00:00",
   "store_id": "5053574",
-  "count": 245,
+  "count": 253,
   "products": [
+    {
+      "id": "384793058",
+      "sku": "2996459|6|156",
+      "name": "SHORT CON CORDON",
+      "description": "Short con cordon: comodidad y estilo para todos los días Descubrí el Short con cintura elastizada y cordón , una prenda pensada para brindarte confort y practicidad en cada uso. Su diseño adaptable permite un calce cómodo, acompañando el movimiento de manera natural y favoreciendo una sensación de libertad durante todo el día. Confeccionado en Fibrana Satin , este short ofrece una textura suave, l",
+      "price": 10000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_ce1e1cab-2cf8-473c-b254-efd085302e6b_5053574_5545376-21139ffe1b0d050ebf17961352223637-1024-1024.webp",
+      "sizes": [
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Amarillo",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Blanco",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "Verde",
+          "hex": "#2e7d32"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Faldas y Shorts"
+      ],
+      "url": "https://fressia.net/productos/short-con-cordon-1edjs/",
+      "position": 9999
+    },
+    {
+      "id": "384789357",
+      "sku": "0496900|5|16",
+      "name": "VESTIDO FADED",
+      "description": "Vestido Faded: estilo moderno y comodidad en una sola prenda Descubrí el Vestido Faded , un vestido corto pensado para acompañarte con frescura y estilo en diferentes ocasiones. Su confección en Morley con lycra aporta una textura suave, elástica y confortable, ideal para adaptarse al cuerpo con un calce favorecedor. Su diseño con espalda deportiva suma un detalle actual y funcional, brindando may",
+      "price": 15000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_n9abipn9abipn9ab-f45a2a01dc5c4e9fb617961330916046-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [],
+      "url": "https://fressia.net/productos/vestido-faded-18t7g/",
+      "position": 9999
+    },
+    {
+      "id": "384629477",
+      "sku": "0496380|5|16",
+      "name": "MUSCULOSA HAZE",
+      "description": "Musculosa Haze: comodidad y detalle en un diseño versátil Descubrí la Musculosa Haze , una prenda pensada para acompañarte con estilo y confort en cualquier momento del día. Su diseño de bretel con puntilla en el escote aporta un toque femenino y delicado, ideal para sumar un detalle especial a tus looks. Confeccionada en morley con lycra , ofrece una textura suave, elasticidad y un calce cómodo q",
+      "price": 10000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_ezx8dyezx8dyezx8-065f07b9861fb9190b17960635525590-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-haze-f6dto/",
+      "position": 9999
+    },
+    {
+      "id": "384623762",
+      "sku": "0416470|5|16",
+      "name": "VESTIDO FADED AM",
+      "description": "Vestido Faded AM: estilo y comodidad en una sola prenda Descubrí el Vestido Faded AM , una opción ideal para quienes buscan un look moderno, femenino y confortable. Este vestido corto forma parte de la línea Amor Mio y está confeccionado en Morley con lycra , un tejido suave, elástico y resistente que se adapta al cuerpo con comodidad. Su diseño con espalda deportiva aporta un estilo actual y vers",
+      "price": 18000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_p7nv20p7nv20p7nv-8f7c9d39a5a6da1e5717960626758165-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Amor mío",
+        "Vestidos"
+      ],
+      "url": "https://fressia.net/productos/vestido-faded-am-1315n/",
+      "position": 9999
+    },
     {
       "id": "384123659",
       "sku": "2727031|10|74",
       "name": "BIKINI MAI",
       "description": "",
       "price": 16000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_68on5268on5268on-197dd16d1538c8a15617958088444701-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_832e1a86-d58d-4b01-bc39-a582e92b1775_5053574_5545376-44122e3d314cd5919d17960627771521-1024-1024.webp",
       "sizes": [
         "1",
         "2"
@@ -33,7 +134,7 @@
       "name": "BIKINI MUNA",
       "description": "",
       "price": 16000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_xgtlxnxgtlxnxgtl-60ba370cbdd93aa3b317958090590978-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_17945e64-bf7c-41f5-be6a-5cc3892c4c41_5053574_5545376-145b211e436dbbc94917960628054719-1024-1024.webp",
       "sizes": [
         "1",
         "2",
@@ -65,7 +166,7 @@
       "id": "384092683",
       "sku": "0915150|5|74",
       "name": "MUSCULOSA KORE AM",
-      "description": "",
+      "description": "Musculosa Kore AM: estilo y comodidad en una prenda versátil Descubrí la Musculosa Kore AM , una prenda de la línea Amor Mio pensada para acompañarte con confort y estilo en tu día a día. Su diseño con escote cuadrado aporta un acabado moderno y femenino, ideal para realzar la figura con un look simple y elegante. Confeccionada en Morley rayado , ofrece una textura suave, elasticidad y un calce có",
       "price": 10000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_e6ysr1e6ysr1e6ys-59c1be881c46688e1117958052838545-1024-1024.jpg",
       "sizes": [
@@ -278,7 +379,7 @@
       "id": "383375410",
       "sku": "9517591|5|15",
       "name": "MUSCULOSA FLORAS AM",
-      "description": "",
+      "description": "Musculosa Floras AM: comodidad y estilo en una prenda versátil Descubrí la Musculosa Floras AM , una prenda de la línea Amor Mio pensada para acompañarte con frescura y confort durante todo el día. Su diseño con escote base aporta un estilo simple y femenino, ideal para usar en looks casuales o para combinar con otras prendas. Confeccionada en Baby Cotton , ofrece una textura suave al tacto, livia",
       "price": 14500.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_4c13be37-aab1-4825-84cb-7ea5760b2942_5053574_5545376-58b25bf7b90b0c008e17956264084349-1024-1024.jpg",
       "sizes": [
@@ -311,7 +412,7 @@
       "id": "383375388",
       "sku": "9518400|5|15",
       "name": "SHORT FLORAS AM",
-      "description": "",
+      "description": "Short Floras AM: suavidad y delicadeza para todos los días Descubrí el Short Floras AM , una prenda de la línea Amor Mio pensada para ofrecer comodidad y estilo en cada uso. Confeccionado en Baby cotton , brinda una textura suave y agradable al tacto, ideal para acompañar rutinas diarias con frescura. Su diseño fluido aporta libertad de movimiento y una caída liviana que se adapta con naturalidad.",
       "price": 14500.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_af28ee41-89f4-4ba1-83c4-760e47125655_5053574_5545376-86bce6a22d2ea5609f17956317448315-1024-1024.jpg",
       "sizes": [
@@ -333,7 +434,10 @@
           "hex": "#e91e8c"
         }
       ],
-      "categories": [],
+      "categories": [
+        "Amor mío",
+        "Faldas y Shorts"
+      ],
       "url": "https://fressia.net/productos/short-floras-am-hf2eh/",
       "position": 9999
     },
@@ -372,7 +476,7 @@
       "id": "382454121",
       "sku": "4740000|5|74",
       "name": "VESTIDO MAYA",
-      "description": "",
+      "description": "Vestido Maya: elegancia y frescura en un diseño versátil Descubrí el Vestido Maya , una prenda pensada para acompañarte con estilo y comodidad en distintas ocasiones. Su diseño halter para atar aporta un ajuste regulable y favorecedor, mientras que la puntilla en el escote suma un detalle delicado y femenino. Confeccionado en Modal soft sublimado , ofrece una textura suave al tacto, liviana y conf",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm2021-959363e5468d20e21717951937376265-1024-1024.jpg",
       "sizes": [
@@ -404,7 +508,7 @@
       "id": "382417396",
       "sku": "2994290|5|36",
       "name": "VESTIDO GERANIO",
-      "description": "",
+      "description": "Vestido Geranio: elegancia y comodidad en un solo dise&ntilde;o Descubr&iacute; el Vestido Geranio , una prenda pensada para acompa&ntilde;arte con estilo en distintas ocasiones. Su dise&ntilde;o cruzado con lazo aporta un detalle femenino y favorecedor, ideal para realzar la silueta con un acabado delicado y moderno. Confeccionado en tela Fibrana satin , ofrece una textura suave, liviana y con un",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_mpmqxwmpmqxwmpmq-042a845923e279eb3417951861825419-1024-1024.jpg",
       "sizes": [
@@ -448,7 +552,7 @@
       "id": "381870239",
       "sku": "9540030|5|9",
       "name": "MUSCULOSA CAELI",
-      "description": "",
+      "description": "Musculosa Caeli: estilo delicado y comodidad para todos los días Descubrí la Musculosa Caeli , una prenda versátil que combina diseño femenino y confort. Confeccionada en Morley Desagujado , ofrece una textura liviana, suave y con excelente caída, ideal para acompañarte en distintas ocasiones. Su detalle de puntilla suma un toque delicado y elegante, realzando el diseño con un acabado sutil y mode",
       "price": 10000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i114270-de044fb7ed6e8206b317950030322861-1024-1024.jpg",
       "sizes": [
@@ -488,7 +592,7 @@
       "id": "381606685",
       "sku": "0998460|5|74",
       "name": "MUSCULOSA KORE",
-      "description": "",
+      "description": "Musculosa Kore: comodidad y estilo para todos los días Descubrí la Musculosa Kore , una prenda versátil pensada para acompañarte con frescura y confort en cada momento. Su diseño con escote cuadrado aporta un detalle moderno y femenino, ideal para realzar la silueta con un estilo simple y actual. Confeccionada en morley rayado , ofrece una textura suave, elástica y agradable al tacto, perfecta par",
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_hsra1mhsra1mhsra-ed81eaf965bc2a916c17949180814542-1024-1024.jpg",
       "sizes": [
@@ -524,7 +628,7 @@
       "id": "381341571",
       "sku": "2515200|5|15",
       "name": "REMERA YVONNE AM LISA",
-      "description": "",
+      "description": "Remera Yvonne AM lisa: básica, cómoda y versátil Descubrí la Remera Yvonne AM lisa , una remera básica de la línea Amor Mio pensada para acompañarte con comodidad en el día a día. Su diseño con escote redondo aporta un estilo clásico y fácil de combinar, ideal para crear looks simples y actuales. Confeccionada en jersey sin lycra , ofrece una textura liviana y agradable al tacto, perfecta para qui",
       "price": 10000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/amor-mio5503-44bc95d0bb61c031f717956358243749-1024-1024.jpg",
       "sizes": [
@@ -1007,7 +1111,7 @@
       "sku": "2700040|10|29",
       "name": "BIKINI KILA",
       "description": "Bikini Kila: estilo y comodidad en cada detalle Descubrí la Bikini Kila, un conjunto pensado para quienes buscan combinar diseño y funcionalidad. Este modelo incluye un corpiño triangulito con avio en los breteles , que aporta un toque moderno y resistente, garantizando un ajuste seguro y cómodo. La bombacha vedetina completa el conjunto con un corte favorecedor que realza la figura, ofreciendo li",
-      "price": 14000.0,
+      "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113654-ae0715780f2fff1dd217945966197717-1024-1024.jpg",
       "sizes": [
         "1",
@@ -1381,6 +1485,10 @@
           "hex": "#1565c0"
         },
         {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
           "name": "Chocolate",
           "hex": "#4e342e"
         },
@@ -1389,7 +1497,10 @@
           "hex": "#2e7d32"
         }
       ],
-      "categories": [],
+      "categories": [
+        "Colección principal",
+        "Pantalones"
+      ],
       "url": "https://fressia.net/productos/pantalon-marsella-1vk96/",
       "position": 9999
     },
@@ -1572,8 +1683,6 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1591-68cbc629b22a978fa717913098500659-1024-1024.jpg",
       "sizes": [
-        "1",
-        "2",
         "3",
         "4"
       ],
@@ -1598,7 +1707,6 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1601-0160b658c34faa6a6117913099956292-1024-1024.jpg",
       "sizes": [
-        "1",
         "4"
       ],
       "colors": [
@@ -1621,17 +1729,8 @@
       "description": "Bikini Ondina: elegancia y comodidad para tus días de playa Descubrí el Bikini Ondina, un conjunto diseñado para quienes buscan estilo y funcionalidad. Este conjunto incluye un corpiño triangulito para atar , que permite un ajuste personalizado y cómodo, ideal para adaptarse a diferentes tipos de cuerpo. La bombacha vedetina complementa el look con un diseño moderno y favorecedor, que realza la fi",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113641-66aa557337ca16903a17945964899126-1024-1024.jpg",
-      "sizes": [
-        "1",
-        "2",
-        "3"
-      ],
-      "colors": [
-        {
-          "name": "Lunares",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -2513,7 +2612,10 @@
           "hex": "#1a1a1a"
         }
       ],
-      "categories": [],
+      "categories": [
+        "Amor mío",
+        "Remeras y Musculosas"
+      ],
       "url": "https://fressia.net/productos/remera-yvonne-am-11gfr/",
       "position": 9999
     },
@@ -3877,6 +3979,7 @@
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc6998-9bd6738c55d9ed527317897322419087-1024-1024.jpg",
       "sizes": [
+        "L",
         "M"
       ],
       "colors": [
@@ -4065,7 +4168,7 @@
       "name": "CHALECO MALAGA",
       "description": "Chaleco Malaga: sofisticaci&oacute;n y comodidad en una sola prenda. Este chaleco est&aacute; confeccionado en lino sastrero , una tela de alta calidad que aporta estructura y ligereza, ideal para quienes buscan elegancia sin renunciar al confort. Su dise&ntilde;o incluye un lazo para atar, que permite ajustar la prenda a tu medida y aporta un toque femenino y refinado. Perfecto para combinar con ",
       "price": 15000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28162-4fa526bee34417866817867207117091-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia0890-8d5945998a5bac885517961281498305-1024-1024.jpg",
       "sizes": [
         "L",
         "M"
@@ -4432,7 +4535,8 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28306-43954be26c4a3ee42417867103788510-1024-1024.jpg",
       "sizes": [
         "L",
-        "M"
+        "M",
+        "XL"
       ],
       "colors": [
         {
@@ -4754,6 +4858,10 @@
         {
           "name": "Indigo",
           "hex": "#cccccc"
+        },
+        {
+          "name": "Rosa",
+          "hex": "#e91e8c"
         }
       ],
       "categories": [
@@ -5318,8 +5426,8 @@
       "price": 25000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28895-36186ad87684d9219517867098842852-1024-1024.jpg",
       "sizes": [
-        "M",
-        "S"
+        "L",
+        "M"
       ],
       "colors": [
         {
@@ -6335,6 +6443,40 @@
       "position": 9999
     },
     {
+      "id": "308600981",
+      "sku": "2087301|5|9",
+      "name": "MUSCULOSA CON TAJOS LATERALES Y ESTAMPA EN RUEDO",
+      "description": "Tela: Jersey spoom",
+      "price": 5000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc2602-108c4ed560a05c1c1a17649367967875-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "#d4b896"
+        },
+        {
+          "name": "Crudo",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Rosa",
+          "hex": "#e91e8c"
+        }
+      ],
+      "categories": [
+        "CYBER FRESSIA",
+        "Remeras y musculosas",
+        "Colección principal",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-con-tajos-laterales-y-estampa-en-ruedo-11otv/",
+      "position": 9999
+    },
+    {
       "id": "308476048",
       "sku": "0498670|5|16",
       "name": "VESTIDO RAW",
@@ -6426,6 +6568,31 @@
       "position": 9999
     },
     {
+      "id": "307797597",
+      "sku": "1217710|5|100",
+      "name": "MUSCULOSA ESCOTE U, CON ETIQUETA BORDADA",
+      "description": "Tela: Morley viscolycra",
+      "price": 8000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc1819-943345852dff112c6c17634079055986-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Off White",
+          "hex": "#cccccc"
+        }
+      ],
+      "categories": [
+        "Amor mío",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-escote-u-con-etiqueta-bordada-50ooo/",
+      "position": 9999
+    },
+    {
       "id": "307376095",
       "sku": "1210021|5|100",
       "name": "REMERA BÁSICA CON DETALLE EN MANGA",
@@ -6450,6 +6617,34 @@
         "Remeras y Musculosas"
       ],
       "url": "https://fressia.net/productos/remera-basica-con-detalle-en-manga-1mxgy/",
+      "position": 9999
+    },
+    {
+      "id": "306177360",
+      "sku": "7480850|5|9",
+      "name": "MUSCULOSA CON BRETELES CRUZADOS",
+      "description": "Tela: Fibrana lisa",
+      "price": 8000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc2115-8f9f870e3094cde00f17631434824296-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "#d4b896"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-con-breteles-cruzados-qeia1/",
       "position": 9999
     },
     {
@@ -6481,7 +6676,6 @@
       "price": 5000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc2013-23c798ab871199849817631461111932-1024-1024.jpg",
       "sizes": [
-        "L",
         "M"
       ],
       "colors": [
@@ -6712,7 +6906,7 @@
       "name": "ENTERIZA DAHLIA AM",
       "description": "La Enteriza Dahlia &nbsp;de nuestra l&iacute;nea Amor M&iacute;o es una malla dise&ntilde;ada para combinar comodidad y estilo en la playa o la pileta. Confeccionada en suave tela morley 3D , ofrece un ajuste c&oacute;modo y favorecedor. Su dise&ntilde;o incluye un lazo para atar en la espalda , que aporta un toque femenino y permite ajustar la malla a tu medida. Perfecta para lucir con elegancia ",
       "price": 20000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-09-0351787-282a100bf5997dc0a317576788480724-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/amor-mio5199-8039ae76c296b4cb5c17960558299815-1024-1024.jpg",
       "sizes": [
         "L",
         "M",
@@ -6800,8 +6994,7 @@
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-09-17-fressia00148-a915e5e987e3ba30fa17582136252556-1024-1024.jpg",
       "sizes": [
-        "1",
-        "2"
+        "1"
       ],
       "colors": [
         {
@@ -7071,10 +7264,11 @@
       "name": "MUSCULOSA NUR",
       "description": "Musculosa Nur: elegancia y comodidad en una sola prenda . Esta musculosa destaca por su escote redondo cl&aacute;sico, que aporta un toque de sencillez y sofisticaci&oacute;n a cualquier look. Confeccionada en tela morley con lycra , ofrece una textura suave, fresca y con la elasticidad necesaria para un ajuste c&oacute;modo y favorecedor. Adem&aacute;s, el detalle de hotfix a&ntilde;ade un sutil ",
       "price": 12000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28238-e6946d9d8fc38520a417867073985552-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_3qv3ve3qv3ve3qv3-4ca0cf54b378b3efd517960664508276-1024-1024.jpg",
       "sizes": [
         "L",
-        "M"
+        "M",
+        "XL"
       ],
       "colors": [
         {
@@ -7084,6 +7278,10 @@
         {
           "name": "Celeste",
           "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
         }
       ],
       "categories": [
@@ -7482,6 +7680,38 @@
       "position": 9999
     },
     {
+      "id": "246801443",
+      "sku": "5596990|5|16",
+      "name": "VESTIDO MINI, ESCOTE V",
+      "description": "Tela: Sat&eacute;n de Punto",
+      "price": 10000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc1844-817141c4eb632763c817634729884844-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "Off White",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Rojo",
+          "hex": "#d32f2f"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Vestidos y Monos"
+      ],
+      "url": "https://fressia.net/productos/vestido-mini-escote-v/",
+      "position": 9999
+    },
+    {
       "id": "246507654",
       "sku": "7296880|5|35",
       "name": "STRAPLESS",
@@ -7659,10 +7889,6 @@
         {
           "name": "Chocolate",
           "hex": "#4e342e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Rosa",
