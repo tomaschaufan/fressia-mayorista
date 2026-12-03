@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-02T04:00:25.057417+00:00",
+  "updated_at": "2026-12-03T04:36:57.827792+00:00",
   "store_id": "5053574",
-  "count": 253,
+  "count": 254,
   "products": [
+    {
+      "id": "385059078",
+      "sku": "0418470|5|16",
+      "name": "MUSCULOSA HAZE AM",
+      "description": "",
+      "price": 13000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_fymo4lfymo4lfymo-e5717beb05949075fb17962158209639-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Amor mío",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-haze-am-dxm6g/",
+      "position": 9999
+    },
     {
       "id": "384793058",
       "sku": "2996459|6|156",
@@ -1493,6 +1518,10 @@
           "hex": "#4e342e"
         },
         {
+          "name": "Rojo",
+          "hex": "#d32f2f"
+        },
+        {
           "name": "Verde",
           "hex": "#2e7d32"
         }
@@ -1683,6 +1712,8 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1591-68cbc629b22a978fa717913098500659-1024-1024.jpg",
       "sizes": [
+        "1",
+        "2",
         "3",
         "4"
       ],
@@ -1729,8 +1760,15 @@
       "description": "Bikini Ondina: elegancia y comodidad para tus días de playa Descubrí el Bikini Ondina, un conjunto diseñado para quienes buscan estilo y funcionalidad. Este conjunto incluye un corpiño triangulito para atar , que permite un ajuste personalizado y cómodo, ideal para adaptarse a diferentes tipos de cuerpo. La bombacha vedetina complementa el look con un diseño moderno y favorecedor, que realza la fi",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113641-66aa557337ca16903a17945964899126-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
+      "sizes": [
+        "1"
+      ],
+      "colors": [
+        {
+          "name": "Lunares",
+          "hex": "#cccccc"
+        }
+      ],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -2883,14 +2921,31 @@
       "name": "EIRA PREMIUM",
       "description": "Remera Eira Premium: b&aacute;sica, c&oacute;moda y con estilo Descubr&iacute; la Remera Eira Premium, una prenda esencial para tu guardarropa diario. Confeccionada en jersey sin lycra , ofrece una textura suave y c&oacute;moda, ideal para quienes buscan una opci&oacute;n fresca y liviana. Su dise&ntilde;o con escote redondo y manga corta aporta un estilo cl&aacute;sico y vers&aacute;til, perfecto",
       "price": 9000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/watermarked_img_9277143178120083385-2f8e608bfa57693ac117907665669011-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_b6nsfeb6nsfeb6ns-986c05ce8b3c2dea2f17962200246545-1024-1024.jpg",
       "sizes": [
-        "L"
+        "L",
+        "M"
       ],
       "colors": [
         {
           "name": "Blanco",
           "hex": "#ffffff"
+        },
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "Rosa",
+          "hex": "#e91e8c"
+        },
+        {
+          "name": "Verde",
+          "hex": "#2e7d32"
         }
       ],
       "categories": [
@@ -6128,14 +6183,6 @@
         {
           "name": "Bordo",
           "hex": "#7b1a2c"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Off White",
