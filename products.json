@@ -1,8 +1,72 @@
 {
-  "updated_at": "2026-12-04T14:22:56.826957+00:00",
+  "updated_at": "2026-12-04T22:20:09.373386+00:00",
   "store_id": "5053574",
-  "count": 254,
+  "count": 258,
   "products": [
+    {
+      "id": "385782942",
+      "sku": "2727051|10|156",
+      "name": "BIKINI LAIRA",
+      "description": "",
+      "price": 19000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_khvrk7khvrk7khvr-d12d94f061afe0498a17964011263392-1024-1024.jpg",
+      "sizes": [],
+      "colors": [],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-laira-jvhkf/",
+      "position": 9999
+    },
+    {
+      "id": "385782827",
+      "sku": "2727061|10|9",
+      "name": "BIKINI SEREN",
+      "description": "",
+      "price": 16000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/whatsapp-image-2026-12-04-at-11-04-34-am-1-7463ed0fe71b7cf14e17964012198489-1024-1024.jpg",
+      "sizes": [],
+      "colors": [],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-seren-1jjt3/",
+      "position": 9999
+    },
+    {
+      "id": "385782714",
+      "sku": "2727041|10|16",
+      "name": "BIKINI DREYA",
+      "description": "",
+      "price": 16000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_ger2fager2fager2-1-8d729060584f17d77e17964012814040-1024-1024.jpg",
+      "sizes": [],
+      "colors": [],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-dreya-1w8wg/",
+      "position": 9999
+    },
+    {
+      "id": "385782588",
+      "sku": "2727071|10|156",
+      "name": "BIKINI CORALIA",
+      "description": "",
+      "price": 19000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/whatsapp-image-2026-12-04-at-11-04-33-am-1-25c38730e60406dbf917964013247379-1024-1024.jpg",
+      "sizes": [],
+      "colors": [],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-coralia-4ejua/",
+      "position": 9999
+    },
     {
       "id": "385059078",
       "sku": "0418470|5|16",
@@ -223,7 +287,7 @@
     {
       "id": "384026450",
       "sku": "2700431|10|29",
-      "name": "BIKINI NERIDA",
+      "name": "PREVENTA-BIKINI NERIDA",
       "description": "",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image-18-579a856e1d5d1f7ec017957881913785-1024-1024.jpg",
