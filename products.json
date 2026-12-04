@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:36:57.827792+00:00",
+  "updated_at": "2026-12-04T05:43:58.221925+00:00",
   "store_id": "5053574",
   "count": 254,
   "products": [
@@ -167,10 +167,6 @@
         "4"
       ],
       "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
         {
           "name": "Chocolate",
           "hex": "#4e342e"
@@ -1514,14 +1510,6 @@
           "hex": "#7b1a2c"
         },
         {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Rojo",
-          "hex": "#d32f2f"
-        },
-        {
           "name": "Verde",
           "hex": "#2e7d32"
         }
@@ -1622,6 +1610,10 @@
           "hex": "#cccccc"
         },
         {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
           "name": "Negro",
           "hex": "#1a1a1a"
         }
@@ -1661,12 +1653,14 @@
     {
       "id": "372118207",
       "sku": "2700011|10|150",
-      "name": "BIKINI AVERY",
+      "name": "PREVENTA-BIKINI AVERY",
       "description": "Bikini Avery: estilo y comodidad en microfibra print Descubrí el Bikini Avery, un conjunto diseñado para quienes buscan combinar moda y funcionalidad. Está compuesto por un corpiño triangulito para atar y una bombacha para atar, confeccionados en microfibra con un atractivo print que aporta frescura y modernidad a tu look de playa o pileta. La microfibra garantiza una textura suave y un secado ráp",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1581-a2009dae593a464d3617913097984995-1024-1024.jpg",
       "sizes": [
-        "4"
+        "1",
+        "2",
+        "3"
       ],
       "colors": [
         {
@@ -1684,16 +1678,22 @@
     {
       "id": "372118185",
       "sku": "2700012|10|173",
-      "name": "BIKINI DOTS",
+      "name": "PREVENTA-BIKINI DOTS",
       "description": "Bikini Dots: elegancia y comodidad para tus días de verano Descubrí el Bikini Dots, un conjunto diseñado para quienes valoran la combinación entre estilo y confort. Confeccionado en microfibra de alta calidad, este bikini ofrece una textura suave y liviana ideal para disfrutar del sol y el agua con total libertad. El corpiño triangulito para atar permite un ajuste personalizado, adaptándose a dife",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1571-97c3d029a934707e9e17913097005906-1024-1024.jpg",
       "sizes": [
-        "4"
+        "1",
+        "2",
+        "3"
       ],
       "colors": [
         {
-          "name": "Lunares",
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Fucsia",
           "hex": "#cccccc"
         }
       ],
@@ -1713,7 +1713,6 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1591-68cbc629b22a978fa717913098500659-1024-1024.jpg",
       "sizes": [
         "1",
-        "2",
         "3",
         "4"
       ],
@@ -1737,15 +1736,8 @@
       "description": "Bikini Nerissa: elegancia y comodidad en microfibra print Descubrí el Bikini Nerissa, un conjunto pensado para quienes buscan estilo y confort en cada detalle. Confeccionado en microfibra print , una tela suave, liviana y de secado rápido, que se adapta perfectamente a la piel y brinda una sensación fresca durante todo el día. El corpiño triangulito para atar ofrece un ajuste personalizado y cómod",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1601-0160b658c34faa6a6117913099956292-1024-1024.jpg",
-      "sizes": [
-        "4"
-      ],
-      "colors": [
-        {
-          "name": "Rayas",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -1760,15 +1752,8 @@
       "description": "Bikini Ondina: elegancia y comodidad para tus días de playa Descubrí el Bikini Ondina, un conjunto diseñado para quienes buscan estilo y funcionalidad. Este conjunto incluye un corpiño triangulito para atar , que permite un ajuste personalizado y cómodo, ideal para adaptarse a diferentes tipos de cuerpo. La bombacha vedetina complementa el look con un diseño moderno y favorecedor, que realza la fi",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113641-66aa557337ca16903a17945964899126-1024-1024.jpg",
-      "sizes": [
-        "1"
-      ],
-      "colors": [
-        {
-          "name": "Lunares",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -7546,7 +7531,6 @@
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-11-1259377-5bc19f9ccfc736284317634716162531-1024-1024.jpg",
       "sizes": [
-        "1",
         "2",
         "3",
         "4"
@@ -7919,7 +7903,7 @@
       "name": "MUSCULOSA ELENI",
       "description": "Musculosa Eleni: frescura y estilo con un diseño pensado para vos Descubrí la Musculosa Eleni, una prenda esencial para el verano o para combinar con capas en cualquier estación. Su diseño halter con escote en V y espalda descubierta resalta la femineidad de manera sutil y elegante. Confeccionada en jersey algodón con lycra, ofrece una textura suave, elástica y transpirable, ideal para mantener la",
       "price": 8000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia0678-293fe2671693f26eed17900784814434-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia0508-5b66132ab76f6367b517900784409844-1024-1024.jpg",
       "sizes": [
         "L",
         "M"
