@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:54:34.149260+00:00",
+  "updated_at": "2026-12-06T21:05:09.580606+00:00",
   "store_id": "5053574",
   "count": 258,
   "products": [
@@ -7542,10 +7542,6 @@
         {
           "name": "Coral",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Lila",
-          "hex": "#ce93d8"
         },
         {
           "name": "Lima",
