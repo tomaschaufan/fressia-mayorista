@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:00:01.088781+00:00",
+  "updated_at": "2026-12-07T13:03:32.427098+00:00",
   "store_id": "5053574",
   "count": 258,
   "products": [
@@ -1190,12 +1190,29 @@
     {
       "id": "376037242",
       "sku": "2700040|10|29",
-      "name": "BIKINI KILA",
+      "name": "PREVENTA REINGRESO-BIKINI KILA",
       "description": "Bikini Kila: estilo y comodidad en cada detalle Descubrí la Bikini Kila, un conjunto pensado para quienes buscan combinar diseño y funcionalidad. Este modelo incluye un corpiño triangulito con avio en los breteles , que aporta un toque moderno y resistente, garantizando un ajuste seguro y cómodo. La bombacha vedetina completa el conjunto con un corte favorecedor que realza la figura, ofreciendo li",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113654-ae0715780f2fff1dd217945966197717-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
       "categories": [
         "Colección principal",
         "Mallas"
