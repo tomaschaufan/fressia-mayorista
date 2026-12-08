@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-07T13:03:32.427098+00:00",
+  "updated_at": "2026-12-08T03:21:33.071068+00:00",
   "store_id": "5053574",
-  "count": 258,
+  "count": 259,
   "products": [
+    {
+      "id": "386235511",
+      "sku": "4779410|5|20",
+      "name": "MUSCULOSA IGNA",
+      "description": "",
+      "price": 8000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_hjx8imhjx8imhjx8-f4ef4addbaed938b0017966527158602-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Naranja",
+          "hex": "#e64a19"
+        },
+        {
+          "name": "Rojo",
+          "hex": "#d32f2f"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-igna-1rrdy/",
+      "position": 9999
+    },
     {
       "id": "385782942",
       "sku": "2727051|10|156",
@@ -200,16 +228,8 @@
       "description": "",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_832e1a86-d58d-4b01-bc39-a582e92b1775_5053574_5545376-44122e3d314cd5919d17960627771521-1024-1024.webp",
-      "sizes": [
-        "1",
-        "2"
-      ],
-      "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -234,10 +254,6 @@
         {
           "name": "Chocolate",
           "hex": "#4e342e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         }
       ],
       "categories": [
@@ -569,10 +585,6 @@
         "M"
       ],
       "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
         {
           "name": "Rosa",
           "hex": "#e91e8c"
@@ -1561,10 +1573,6 @@
         {
           "name": "Azul",
           "hex": "#1565c0"
-        },
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
         },
         {
           "name": "Verde",
@@ -7557,10 +7565,6 @@
       ],
       "colors": [
         {
-          "name": "Coral",
-          "hex": "#cccccc"
-        },
-        {
           "name": "Lima",
           "hex": "#cccccc"
         },
@@ -7741,10 +7745,6 @@
         "XL"
       ],
       "colors": [
-        {
-          "name": "Naranja",
-          "hex": "#e64a19"
-        },
         {
           "name": "Off White",
           "hex": "#cccccc"
