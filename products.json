@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:12:09.885867+00:00",
+  "updated_at": "2026-12-09T01:40:20.890087+00:00",
   "store_id": "5053574",
   "count": 259,
   "products": [
@@ -1355,10 +1355,6 @@
         "M"
       ],
       "colors": [
-        {
-          "name": "Azul",
-          "hex": "#1565c0"
-        },
         {
           "name": "Celeste",
           "hex": "#cccccc"
