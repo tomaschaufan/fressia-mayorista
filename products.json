@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:19:24.103589+00:00",
+  "updated_at": "2026-12-10T05:28:59.584854+00:00",
   "store_id": "5053574",
   "count": 260,
   "products": [
@@ -203,7 +203,10 @@
           "hex": "#1a1a1a"
         }
       ],
-      "categories": [],
+      "categories": [
+        "Colección principal",
+        "Vestidos y Monos"
+      ],
       "url": "https://fressia.net/productos/vestido-faded-18t7g/",
       "position": 9999
     },
@@ -339,7 +342,7 @@
       "id": "384026450",
       "sku": "2700431|10|29",
       "name": "PREVENTA-BIKINI NERIDA",
-      "description": "",
+      "description": "Fecha estimada de despacho a partir del Martes 15-12",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image-18-579a856e1d5d1f7ec017957881913785-1024-1024.jpg",
       "sizes": [
@@ -644,20 +647,12 @@
       ],
       "colors": [
         {
-          "name": "Camel",
-          "hex": "#c19a6b"
-        },
-        {
           "name": "Celeste",
           "hex": "#cccccc"
         },
         {
           "name": "Fucsia",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Off White",
@@ -1237,7 +1232,7 @@
       "id": "376037242",
       "sku": "2700040|10|29",
       "name": "PREVENTA REINGRESO-BIKINI KILA",
-      "description": "Bikini Kila: estilo y comodidad en cada detalle Descubrí la Bikini Kila, un conjunto pensado para quienes buscan combinar diseño y funcionalidad. Este modelo incluye un corpiño triangulito con avio en los breteles , que aporta un toque moderno y resistente, garantizando un ajuste seguro y cómodo. La bombacha vedetina completa el conjunto con un corte favorecedor que realza la figura, ofreciendo li",
+      "description": "Fecha estimada de despacho a partir del Martes 15-12 Bikini Kila: estilo y comodidad en cada detalle Descubr&iacute; la Bikini Kila, un conjunto pensado para quienes buscan combinar dise&ntilde;o y funcionalidad. Este modelo incluye un corpi&ntilde;o triangulito con avio en los breteles , que aporta un toque moderno y resistente, garantizando un ajuste seguro y c&oacute;modo. La bombacha vedetina ",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113654-ae0715780f2fff1dd217945966197717-1024-1024.jpg",
       "sizes": [
@@ -1727,7 +1722,6 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1611-d79f41ae2099da2aa217913095791761-1024-1024.jpg",
       "sizes": [
-        "2",
         "3",
         "4"
       ],
@@ -1773,7 +1767,7 @@
       "id": "372118185",
       "sku": "2700012|10|173",
       "name": "PREVENTA-BIKINI DOTS",
-      "description": "Bikini Dots: elegancia y comodidad para tus días de verano Descubrí el Bikini Dots, un conjunto diseñado para quienes valoran la combinación entre estilo y confort. Confeccionado en microfibra de alta calidad, este bikini ofrece una textura suave y liviana ideal para disfrutar del sol y el agua con total libertad. El corpiño triangulito para atar permite un ajuste personalizado, adaptándose a dife",
+      "description": "Fecha estimada de despacho a partir del Martes 15-12 Bikini Dots: elegancia y comodidad para tus d&iacute;as de verano Descubr&iacute; el Bikini Dots, un conjunto dise&ntilde;ado para quienes valoran la combinaci&oacute;n entre estilo y confort. Confeccionado en microfibra de alta calidad, este bikini ofrece una textura suave y liviana ideal para disfrutar del sol y el agua con total libertad. El ",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1571-97c3d029a934707e9e17913097005906-1024-1024.jpg",
       "sizes": [
@@ -2767,14 +2761,9 @@
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1856-38492bfb4b37dd86e917909567763900-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "colors": [
-        {
-          "name": "Amarillo",
-          "hex": "#cccccc"
-        },
         {
           "name": "Fucsia",
           "hex": "#cccccc"
@@ -4412,10 +4401,6 @@
         {
           "name": "Crudo",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Rosa",
@@ -6626,10 +6611,6 @@
         {
           "name": "Crudo",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Rosa",
