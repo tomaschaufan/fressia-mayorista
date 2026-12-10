@@ -1,8 +1,37 @@
 {
-  "updated_at": "2026-12-10T05:28:59.584854+00:00",
+  "updated_at": "2026-12-10T21:59:43.303461+00:00",
   "store_id": "5053574",
-  "count": 260,
+  "count": 261,
   "products": [
+    {
+      "id": "387101266",
+      "sku": "5018430|5|156",
+      "name": "SHORT STRIPE",
+      "description": "",
+      "price": 12000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_k0gaixk0gaixk0ga-9a4ffb22ea6eb78f7317969311561104-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Faldas y Shorts"
+      ],
+      "url": "https://fressia.net/productos/short-stripe-k8bub/",
+      "position": 9999
+    },
     {
       "id": "386695439",
       "sku": "4798601|5|20",
@@ -163,7 +192,8 @@
       "price": 10000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_ce1e1cab-2cf8-473c-b254-efd085302e6b_5053574_5545376-21139ffe1b0d050ebf17961352223637-1024-1024.webp",
       "sizes": [
-        "L"
+        "L",
+        "M"
       ],
       "colors": [
         {
@@ -646,6 +676,10 @@
         "M"
       ],
       "colors": [
+        {
+          "name": "Camel",
+          "hex": "#c19a6b"
+        },
         {
           "name": "Celeste",
           "hex": "#cccccc"
@@ -1950,10 +1984,6 @@
           "hex": "#d4b896"
         },
         {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
-        {
           "name": "Gris",
           "hex": "#9e9e9e"
         },
@@ -2761,9 +2791,14 @@
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1856-38492bfb4b37dd86e917909567763900-1024-1024.jpg",
       "sizes": [
-        "L"
+        "L",
+        "M"
       ],
       "colors": [
+        {
+          "name": "Amarillo",
+          "hex": "#cccccc"
+        },
         {
           "name": "Fucsia",
           "hex": "#cccccc"
@@ -2927,6 +2962,7 @@
       "price": 22000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia32922-07a185906fc0192b6c17895566908714-1024-1024.jpg",
       "sizes": [
+        "L",
         "M",
         "S",
         "XL"
@@ -3100,10 +3136,6 @@
         {
           "name": "Beige",
           "hex": "#d4b896"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Off White",
@@ -4146,10 +4178,6 @@
         {
           "name": "Gris",
           "hex": "#9e9e9e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         }
       ],
       "categories": [
@@ -7129,28 +7157,8 @@
       "description": "Musculosa Tenerife: frescura y estilo con un toque especial Descubrí la Musculosa Tenerife , confeccionada en lino vintage, una tela que aporta frescura y una textura natural ideal para los días cálidos. Su diseño incluye un lazo en la espalda para atar, que no solo permite un ajuste personalizado sino que también suma un detalle femenino y único. Esta musculosa combina comodidad y elegancia, sien",
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28200-cde0043aab0624939b17867072035710-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Gris",
-          "hex": "#9e9e9e"
-        },
-        {
-          "name": "Verde",
-          "hex": "#2e7d32"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Remeras y Musculosas"
