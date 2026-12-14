@@ -1,12 +1,40 @@
 {
-  "updated_at": "2026-12-14T01:34:20.064547+00:00",
+  "updated_at": "2026-12-14T16:54:37.174970+00:00",
   "store_id": "5053574",
-  "count": 261,
+  "count": 262,
   "products": [
+    {
+      "id": "388039185",
+      "sku": "5040040|5|74",
+      "name": "SHORT STRIPE",
+      "description": "",
+      "price": 12000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_a913lea913lea913-6369afcc9aee18264317972600343831-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Faldas y Shorts"
+      ],
+      "url": "https://fressia.net/productos/short-stripe-qd7lx/",
+      "position": 9999
+    },
     {
       "id": "387101266",
       "sku": "5018430|5|156",
-      "name": "SHORT STRIPE",
+      "name": "SHORT STRIPE AM",
       "description": "",
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_k0gaixk0gaixk0ga-9a4ffb22ea6eb78f7317969311561104-1024-1024.jpg",
@@ -29,7 +57,7 @@
         "Colección principal",
         "Faldas y Shorts"
       ],
-      "url": "https://fressia.net/productos/short-stripe-k8bub/",
+      "url": "https://fressia.net/productos/short-stripe-am-18vlv/",
       "position": 9999
     },
     {
@@ -95,8 +123,7 @@
       "sizes": [
         "1",
         "2",
-        "3",
-        "4"
+        "3"
       ],
       "colors": [
         {
@@ -1627,7 +1654,7 @@
       "name": "PANTALON MARSELLA",
       "description": "Pantalón Marsella: comodidad y estilo con un toque femenino Descubrí el Pantalón Marsella, una prenda versátil confeccionada en fibrana estampada , que combina suavidad y diseño moderno. Su corte recto ofrece un ajuste cómodo y elegante, ideal para acompañar tu día a día con estilo. El detalle del lazo en la cintura aporta un toque femenino y sofisticado, permitiendo ajustar la prenda a tu medida ",
       "price": 27000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i114463-62a5408488de51b77e17948340160876-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113928-bfbd52e209cf02795417948343833498-1024-1024.jpg",
       "sizes": [
         "L",
         "M"
@@ -1721,24 +1748,9 @@
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1781-35f638f438fc2236fb17913095150638-1024-1024.jpg",
       "sizes": [
-        "3",
-        "4",
-        "5",
-        "6"
+        "4"
       ],
       "colors": [
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
         {
           "name": "Negro",
           "hex": "#1a1a1a"
@@ -3224,24 +3236,8 @@
       "description": "Musculosa Maya: elegancia y comodidad en una sola prenda Descubrí la Musculosa Maya , diseñada para ofrecer un estilo delicado y fresco. Esta musculosa halter se caracteriza por su detalle de puntilla en el escote, que aporta un toque femenino y sofisticado. Confeccionada en Modal soft sublimado , una tela suave y liviana, garantiza una sensación agradable sobre la piel y un excelente nivel de tra",
       "price": 10000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_yw3vlfyw3vlfyw3v-71c75fdb6f86de265417882859547139-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Rosa",
-          "hex": "#e91e8c"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Remeras y Musculosas"
@@ -4558,7 +4554,7 @@
       "name": "REMERA SASHA",
       "description": "Remera Sasha: elegancia y comodidad en un diseño único . Esta remera de manga corta destaca por su escote asimétrico , que aporta un toque moderno y sofisticado a tu look diario. Confeccionada en tela Jersey s-ly , ofrece una textura suave, liviana y con excelente caída, ideal para mantener la frescura durante todo el día. Su composición permite libertad de movimiento y un ajuste cómodo que se ada",
       "price": 8000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_8q0p2p8q0p2p8q0p-0b4a986d4758e3350917872374257936-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28853-b8acd57003f83bc98017867140021429-1024-1024.jpg",
       "sizes": [
         "L",
         "M"
