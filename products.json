@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:47:14.559797+00:00",
+  "updated_at": "2026-12-16T23:47:10.883931+00:00",
   "store_id": "5053574",
   "count": 261,
   "products": [
@@ -121,7 +121,6 @@
       "price": 19000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_khvrk7khvrk7khvr-d12d94f061afe0498a17964011263392-1024-1024.jpg",
       "sizes": [
-        "1",
         "2",
         "3"
       ],
@@ -3383,10 +3382,6 @@
         },
         {
           "name": "Celeste",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Off White",
           "hex": "#cccccc"
         },
         {
@@ -7247,14 +7242,6 @@
         "XL"
       ],
       "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
         {
           "name": "Negro",
           "hex": "#1a1a1a"
