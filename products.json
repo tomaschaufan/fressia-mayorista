@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:09:41.170650+00:00",
+  "updated_at": "2026-12-16T06:53:46.162481+00:00",
   "store_id": "5053574",
   "count": 262,
   "products": [
@@ -582,22 +582,12 @@
       "price": 14500.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_4c13be37-aab1-4825-84cb-7ea5760b2942_5053574_5545376-58b25bf7b90b0c008e17956264084349-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
         {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
-        {
           "name": "Negro",
           "hex": "#1a1a1a"
-        },
-        {
-          "name": "Rosa",
-          "hex": "#e91e8c"
         }
       ],
       "categories": [
@@ -783,25 +773,12 @@
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_hsra1mhsra1mhsra-ed81eaf965bc2a916c17949180814542-1024-1024.jpg",
       "sizes": [
-        "L",
         "M"
       ],
       "colors": [
         {
           "name": "Celeste",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Celeste/ Choco",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Rosa",
-          "hex": "#e91e8c"
         }
       ],
       "categories": [
@@ -1084,10 +1061,6 @@
         "M"
       ],
       "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
         {
           "name": "Mocca",
           "hex": "#cccccc"
@@ -1762,7 +1735,7 @@
     {
       "id": "372118207",
       "sku": "2700011|10|150",
-      "name": "PREVENTA-BIKINI AVERY",
+      "name": "BIKINI AVERY",
       "description": "Bikini Avery: estilo y comodidad en microfibra print Descubrí el Bikini Avery, un conjunto diseñado para quienes buscan combinar moda y funcionalidad. Está compuesto por un corpiño triangulito para atar y una bombacha para atar, confeccionados en microfibra con un atractivo print que aporta frescura y modernidad a tu look de playa o pileta. La microfibra garantiza una textura suave y un secado ráp",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1581-a2009dae593a464d3617913097984995-1024-1024.jpg",
@@ -1787,7 +1760,7 @@
     {
       "id": "372118185",
       "sku": "2700012|10|173",
-      "name": "PREVENTA-BIKINI DOTS",
+      "name": "BIKINI DOTS",
       "description": "Fecha estimada de despacho a partir del Martes 15-12 Bikini Dots: elegancia y comodidad para tus d&iacute;as de verano Descubr&iacute; el Bikini Dots, un conjunto dise&ntilde;ado para quienes valoran la combinaci&oacute;n entre estilo y confort. Confeccionado en microfibra de alta calidad, este bikini ofrece una textura suave y liviana ideal para disfrutar del sol y el agua con total libertad. El ",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1571-97c3d029a934707e9e17913097005906-1024-1024.jpg",
@@ -1845,8 +1818,17 @@
       "description": "Bikini Nerissa: elegancia y comodidad en microfibra print Descubrí el Bikini Nerissa, un conjunto pensado para quienes buscan estilo y confort en cada detalle. Confeccionado en microfibra print , una tela suave, liviana y de secado rápido, que se adapta perfectamente a la piel y brinda una sensación fresca durante todo el día. El corpiño triangulito para atar ofrece un ajuste personalizado y cómod",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1601-0160b658c34faa6a6117913099956292-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Rayas",
+          "hex": "#cccccc"
+        }
+      ],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -1861,8 +1843,21 @@
       "description": "Bikini Ondina: elegancia y comodidad para tus días de playa Descubrí el Bikini Ondina, un conjunto diseñado para quienes buscan estilo y funcionalidad. Este conjunto incluye un corpiño triangulito para atar , que permite un ajuste personalizado y cómodo, ideal para adaptarse a diferentes tipos de cuerpo. La bombacha vedetina complementa el look con un diseño moderno y favorecedor, que realza la fi",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113641-66aa557337ca16903a17945964899126-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        }
+      ],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -3154,8 +3149,20 @@
           "hex": "#cccccc"
         },
         {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        },
+        {
           "name": "Off White",
           "hex": "#cccccc"
+        },
+        {
+          "name": "Rosa",
+          "hex": "#e91e8c"
         }
       ],
       "categories": [
@@ -3690,10 +3697,6 @@
           "hex": "#9e9e9e"
         },
         {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
           "name": "Rosa",
           "hex": "#e91e8c"
         }
@@ -3948,10 +3951,6 @@
         {
           "name": "Beige",
           "hex": "#d4b896"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
         },
         {
           "name": "Negro",
@@ -6528,16 +6527,8 @@
       "description": "Tela: Morley con lycra",
       "price": 17000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc2281-00e53fe320a7c4749e17649379387051-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Vestidos y Monos"
