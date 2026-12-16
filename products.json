@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T06:53:46.162481+00:00",
+  "updated_at": "2026-12-16T17:47:14.559797+00:00",
   "store_id": "5053574",
-  "count": 262,
+  "count": 261,
   "products": [
     {
       "id": "388039185",
@@ -1062,6 +1062,10 @@
       ],
       "colors": [
         {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
           "name": "Mocca",
           "hex": "#cccccc"
         },
@@ -1723,8 +1727,15 @@
       "description": "Bikini Navy Print: elegancia y comodidad en microfibra print Descubrí el Bikini Navy Print, un conjunto pensado para quienes buscan estilo y funcionalidad en la playa o la pileta. Está compuesto por un corpiño triangulito para atar y una bombacha para atar, ambos confeccionados en microfibra con un delicado print que aporta frescura y modernidad. La textura suave y el ajuste regulable permiten una",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1611-d79f41ae2099da2aa217913095791761-1024-1024.jpg",
-      "sizes": [],
-      "colors": [],
+      "sizes": [
+        "1"
+      ],
+      "colors": [
+        {
+          "name": "Leopardo",
+          "hex": "#cccccc"
+        }
+      ],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -1794,7 +1805,6 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1591-68cbc629b22a978fa717913098500659-1024-1024.jpg",
       "sizes": [
-        "1",
         "3",
         "4"
       ],
@@ -5000,44 +5010,6 @@
       "position": 9999
     },
     {
-      "id": "351397860",
-      "sku": "0126245|5|9",
-      "name": "SWEATER MERINO",
-      "description": "Sweater Merino: elegancia y confort para tus días más frescos El Sweater Merino es una prenda clásica diseñada para quienes buscan un estilo atemporal sin resignar comodidad. Confeccionado en hilado Manhattan, su tela ofrece una textura suave y cálida, ideal para acompañarte en las jornadas más frescas. Su escote en V y manga larga con terminaciones en ribb en el cuello, puños y cintura aseguran u",
-      "price": 30000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_89af4fba-4ed7-4e3e-881a-1d8e0f71eeaa_5053574_5545376-a82828ea35c5346d6617822310172045-1024-1024.png",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Crudo",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Gris",
-          "hex": "#9e9e9e"
-        }
-      ],
-      "categories": [
-        "CYBER FRESSIA",
-        "Sweaters y chalecos",
-        "Colección principal",
-        "Sweaters"
-      ],
-      "url": "https://fressia.net/productos/sweater-merino-ni5h1/",
-      "position": 9999
-    },
-    {
       "id": "351207354",
       "sku": "9895655|5|43",
       "name": "BUZO SEATTLE",
@@ -7495,6 +7467,7 @@
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-11-1259377-5bc19f9ccfc736284317634716162531-1024-1024.jpg",
       "sizes": [
+        "1",
         "2",
         "3",
         "4"
@@ -7507,6 +7480,10 @@
         {
           "name": "Lila",
           "hex": "#ce93d8"
+        },
+        {
+          "name": "Lima",
+          "hex": "#cccccc"
         },
         {
           "name": "Negro",
@@ -7648,6 +7625,10 @@
         "XL"
       ],
       "colors": [
+        {
+          "name": "Naranja",
+          "hex": "#e64a19"
+        },
         {
           "name": "Off White",
           "hex": "#cccccc"
