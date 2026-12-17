@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:41:28.578885+00:00",
+  "updated_at": "2026-12-17T21:49:26.078413+00:00",
   "store_id": "5053574",
   "count": 262,
   "products": [
@@ -436,7 +436,7 @@
     {
       "id": "384026450",
       "sku": "2700431|10|29",
-      "name": "PREVENTA-BIKINI NERIDA",
+      "name": "BIKINI NERIDA",
       "description": "Fecha estimada de despacho a partir del Martes 15-12",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image-18-579a856e1d5d1f7ec017957881913785-1024-1024.jpg",
@@ -3936,16 +3936,8 @@
           "hex": "#d4b896"
         },
         {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
           "name": "Negro",
           "hex": "#1a1a1a"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
         }
       ],
       "categories": [
