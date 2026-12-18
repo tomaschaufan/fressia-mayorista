@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:47:32.508686+00:00",
+  "updated_at": "2026-12-18T14:42:46.408724+00:00",
   "store_id": "5053574",
   "count": 262,
   "products": [
@@ -706,16 +706,8 @@
       "description": "Vestido Maya: elegancia y frescura en un diseño versátil Descubrí el Vestido Maya , una prenda pensada para acompañarte con estilo y comodidad en distintas ocasiones. Su diseño halter para atar aporta un ajuste regulable y favorecedor, mientras que la puntilla en el escote suma un detalle delicado y femenino. Confeccionado en Modal soft sublimado , ofrece una textura suave al tacto, liviana y conf",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm2021-959363e5468d20e21717951937376265-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Rosa",
-          "hex": "#e91e8c"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Vestidos y Monos"
@@ -1739,6 +1731,9 @@
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1781-35f638f438fc2236fb17913095150638-1024-1024.jpg",
       "sizes": [
+        "1",
+        "2",
+        "3",
         "4"
       ],
       "colors": [
@@ -2908,22 +2903,12 @@
       "price": 22000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/amor-mio5312-af538c95b1be9be58c17956317086411-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
         {
           "name": "Gris",
           "hex": "#9e9e9e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
         }
       ],
       "categories": [
@@ -7770,10 +7755,6 @@
         {
           "name": "Gris Melange",
           "hex": "#9e9e9e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Rosa",
