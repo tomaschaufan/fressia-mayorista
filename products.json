@@ -1,8 +1,82 @@
 {
-  "updated_at": "2026-12-18T14:42:46.408724+00:00",
+  "updated_at": "2026-12-18T19:30:28.183972+00:00",
   "store_id": "5053574",
-  "count": 262,
+  "count": 264,
   "products": [
+    {
+      "id": "388991366",
+      "sku": "2700470|10|29",
+      "name": "BIKINI AZULA",
+      "description": "",
+      "price": 15000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_c36bf4bf30f5441f-af765872b0d01b9fd917976079544732-1024-1024.jpg",
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-azula-x0fok/",
+      "position": 9999
+    },
+    {
+      "id": "388989038",
+      "sku": "2700460|10|29",
+      "name": "BIKINI ATTINA",
+      "description": "",
+      "price": 15000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_76f772b862b668ae-fc488378d4f140938c17976087251644-1024-1024.jpg",
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-attina-12msm/",
+      "position": 9999
+    },
     {
       "id": "388853506",
       "sku": "0699940|5|156",
@@ -619,15 +693,8 @@
       "description": "Musculosa Floras AM: comodidad y estilo en una prenda versátil Descubrí la Musculosa Floras AM , una prenda de la línea Amor Mio pensada para acompañarte con frescura y confort durante todo el día. Su diseño con escote base aporta un estilo simple y femenino, ideal para usar en looks casuales o para combinar con otras prendas. Confeccionada en Baby Cotton , ofrece una textura suave al tacto, livia",
       "price": 14500.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_4c13be37-aab1-4825-84cb-7ea5760b2942_5053574_5545376-58b25bf7b90b0c008e17956264084349-1024-1024.jpg",
-      "sizes": [
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Amor mío",
         "Faldas y Shorts"
@@ -802,15 +869,8 @@
       "description": "Musculosa Kore: comodidad y estilo para todos los días Descubrí la Musculosa Kore , una prenda versátil pensada para acompañarte con frescura y confort en cada momento. Su diseño con escote cuadrado aporta un detalle moderno y femenino, ideal para realzar la silueta con un estilo simple y actual. Confeccionada en morley rayado , ofrece una textura suave, elástica y agradable al tacto, perfecta par",
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_hsra1mhsra1mhsra-ed81eaf965bc2a916c17949180814542-1024-1024.jpg",
-      "sizes": [
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Remeras y Musculosas"
@@ -1303,7 +1363,7 @@
     {
       "id": "376037242",
       "sku": "2700040|10|29",
-      "name": "PREVENTA REINGRESO-BIKINI KILA",
+      "name": "BIKINI KILA",
       "description": "Fecha estimada de despacho a partir del Martes 15-12 Bikini Kila: estilo y comodidad en cada detalle Descubr&iacute; la Bikini Kila, un conjunto pensado para quienes buscan combinar dise&ntilde;o y funcionalidad. Este modelo incluye un corpi&ntilde;o triangulito con avio en los breteles , que aporta un toque moderno y resistente, garantizando un ajuste seguro y c&oacute;modo. La bombacha vedetina ",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113654-ae0715780f2fff1dd217945966197717-1024-1024.jpg",
@@ -1826,16 +1886,8 @@
       "description": "Bikini Avalon: elegancia y comodidad para tus días de sol Descubrí el Bikini Avalon, un conjunto pensado para quienes valoran estilo y confort en la playa o la piscina. Este corpiño triangulito para atar, confeccionado en microfibra, ofrece un ajuste personalizado y una sensación suave sobre la piel, ideal para disfrutar con total libertad. La bombacha vedetina completa el conjunto con un diseño m",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1591-68cbc629b22a978fa717913098500659-1024-1024.jpg",
-      "sizes": [
-        "3",
-        "4"
-      ],
-      "colors": [
-        {
-          "name": "Leopardo",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -3133,14 +3185,9 @@
       "price": 25000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image-7-7ed296617697325df617937172709237-1024-1024.jpg",
       "sizes": [
-        "L",
         "M"
       ],
       "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
         {
           "name": "Off White",
           "hex": "#cccccc"
@@ -4048,16 +4095,8 @@
       "description": "Remera Kali: la básica con un toque especial Descubrí la comodidad y el estilo de la Remera Kali , diseñada especialmente para acompañarte en tu día a día. Esta prenda forma parte de la línea Amor Mio , que se caracteriza por su calidad y atención al detalle. Confeccionada en morley rayado con lycra , su tela ofrece una textura suave, fresca y un ajuste confortable gracias a la elasticidad de la l",
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc6998-9bd6738c55d9ed527317897322419087-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Gris",
-          "hex": "#9e9e9e"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Amor mío",
         "Remeras y Musculosas"
@@ -4124,24 +4163,8 @@
       "description": "Vestido Cartagena : un diseño que destaca por su elegancia y detalles únicos. Este vestido presenta un escote en V que realza la figura, acompañado de un cut out en la cintura que aporta un toque moderno y sofisticado. El lazo para atar en la espalda permite ajustar la prenda, brindando comodidad y un fit personalizado. Confeccionado en tela Cey lisa , ofrece una textura suave y fresca, ideal para",
       "price": 18000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm2012-88bffc687b8888657d17909575738323-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
-        {
-          "name": "Gris",
-          "hex": "#9e9e9e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "CYBER FRESSIA",
         "Vestidos",
@@ -4417,20 +4440,8 @@
       "description": "Pantalón Barcelona: comodidad y funcionalidad en un diseño atemporal Este pantalón recto está confeccionado en tela rústica, que le aporta una textura resistente y confortable para el uso diario. Su diseño incluye prácticos bolsillos y un cordón ajustable en la cintura, facilitando un calce personalizado y mayor comodidad. Ideal para quienes buscan una prenda versátil, el Pantalón Barcelona combin",
       "price": 27000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm29015-f915001936afdbe75617867135681962-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Pantalones"
@@ -4896,18 +4907,9 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_bqair0bqair0bqai-67f9d2b80e0e754e5817925962922911-1024-1024.jpg",
       "sizes": [
         "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Indigo",
-          "hex": "#cccccc"
-        },
         {
           "name": "Rosa",
           "hex": "#e91e8c"
@@ -5637,17 +5639,8 @@
       "description": "Top Blaze: elegancia y comodidad en microfibra Descubr&iacute; el Top Blaze , un top de breteles con escote cuadrado que combina estilo y funcionalidad. Confeccionado en microfibra , este top forma parte de la exclusiva l&iacute;nea Amor Mio , garantizando una prenda suave, liviana y resistente. Su dise&ntilde;o con escote cuadrado realza la figura y aporta un toque moderno a cualquier outfit, ide",
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia05marzo11062-b2d697ecf3bd75f8aa17731598079319-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M",
-        "XL"
-      ],
-      "colors": [
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "CYBER FRESSIA",
         "Bodys y tops",
@@ -5879,10 +5872,6 @@
         {
           "name": "Leopardo",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Vison",
