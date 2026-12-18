@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:14:03.986016+00:00",
+  "updated_at": "2026-12-18T07:47:32.508686+00:00",
   "store_id": "5053574",
   "count": 262,
   "products": [
@@ -1761,15 +1761,8 @@
       "description": "Bikini Navy Print: elegancia y comodidad en microfibra print Descubrí el Bikini Navy Print, un conjunto pensado para quienes buscan estilo y funcionalidad en la playa o la pileta. Está compuesto por un corpiño triangulito para atar y una bombacha para atar, ambos confeccionados en microfibra con un delicado print que aporta frescura y modernidad. La textura suave y el ajuste regulable permiten una",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1611-d79f41ae2099da2aa217913095791761-1024-1024.jpg",
-      "sizes": [
-        "1"
-      ],
-      "colors": [
-        {
-          "name": "Leopardo",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
