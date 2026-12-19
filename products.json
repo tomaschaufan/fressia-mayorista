@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:01:15.195823+00:00",
+  "updated_at": "2026-12-19T10:28:19.916464+00:00",
   "store_id": "5053574",
   "count": 264,
   "products": [
@@ -5594,7 +5594,6 @@
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia05marzo10814-2aa54f1f46ee7cb83217731629935134-1024-1024.jpg",
       "sizes": [
-        "L",
         "M"
       ],
       "colors": [
@@ -7232,14 +7231,9 @@
       "price": 32000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia14671-3e5ee63c8cfc75d96217767886341286-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "colors": [
-        {
-          "name": "Fucsia",
-          "hex": "#cccccc"
-        },
         {
           "name": "Rojo",
           "hex": "#d32f2f"
