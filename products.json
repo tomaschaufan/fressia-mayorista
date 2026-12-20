@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:04:15.997923+00:00",
+  "updated_at": "2026-12-20T23:05:36.183305+00:00",
   "store_id": "5053574",
   "count": 264,
   "products": [
@@ -363,8 +363,7 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_n9abipn9abipn9ab-f45a2a01dc5c4e9fb617961330916046-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "colors": [
         {
