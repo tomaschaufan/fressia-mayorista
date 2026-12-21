@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:37:41.235916+00:00",
+  "updated_at": "2026-12-21T21:27:44.271360+00:00",
   "store_id": "5053574",
   "count": 264,
   "products": [
@@ -515,10 +515,7 @@
       "sizes": [
         "1",
         "2",
-        "3",
-        "4",
-        "5",
-        "6"
+        "3"
       ],
       "colors": [
         {
@@ -1496,8 +1493,7 @@
       "price": 25000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113877-923084db21d6cf191717948336219372-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "colors": [
         {
@@ -1522,7 +1518,6 @@
       "sizes": [
         "1",
         "2",
-        "3",
         "4",
         "6"
       ],
@@ -1790,10 +1785,15 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1781-35f638f438fc2236fb17913095150638-1024-1024.jpg",
       "sizes": [
         "2",
-        "3",
-        "4"
+        "4",
+        "5",
+        "6"
       ],
       "colors": [
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        },
         {
           "name": "Negro",
           "hex": "#1a1a1a"
@@ -5482,7 +5482,6 @@
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-19-0313388-2a54219b7f135e849917744515304731-1024-1024.jpg",
       "sizes": [
-        "L",
         "M"
       ],
       "colors": [
@@ -6282,12 +6281,7 @@
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_872d7d8a-c70c-4eb6-81a9-3a223f0e59a9_5053574_5545376-d463fbb88fcfa41c1e17945799324126-1024-1024.webp",
       "sizes": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6"
+        "1"
       ],
       "colors": [
         {
@@ -7379,16 +7373,11 @@
       "price": 13000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc1692-de38495e7ff8bbbb8617634710847414-1024-1024.jpg",
       "sizes": [
-        "1",
         "2",
         "3",
         "4"
       ],
       "colors": [
-        {
-          "name": "Lima",
-          "hex": "#cccccc"
-        },
         {
           "name": "Negro",
           "hex": "#1a1a1a"
