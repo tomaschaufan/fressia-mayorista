@@ -1,8 +1,106 @@
 {
-  "updated_at": "2026-12-22T11:01:11.893547+00:00",
+  "updated_at": "2026-12-22T18:48:31.022810+00:00",
   "store_id": "5053574",
-  "count": 264,
+  "count": 267,
   "products": [
+    {
+      "id": "389974350",
+      "sku": "2700450|10|29",
+      "name": "BIKINI WAVE",
+      "description": "",
+      "price": 15000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/whatsapp-image-2026-12-15-at-12-32-44-pm-dec8963a631a7e1a2617979650163897-1024-1024.jpg",
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [],
+      "url": "https://fressia.net/productos/bikini-wave-v3yxz/",
+      "position": 9999
+    },
+    {
+      "id": "389918880",
+      "sku": "0618420|5|156",
+      "name": "MUSCULOSA CIAR AM",
+      "description": "",
+      "price": 12000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_50c9f79b009e4ade-1083f0c5e04d3aedb117979583819165-1024-1024.jpg",
+      "sizes": [
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Amarillo",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Blanco",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "Celeste",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "Rosa",
+          "hex": "#e91e8c"
+        }
+      ],
+      "categories": [
+        "Amor mío",
+        "Remeras y Musculosas"
+      ],
+      "url": "https://fressia.net/productos/musculosa-ciar-am-nziea/",
+      "position": 9999
+    },
+    {
+      "id": "389908902",
+      "sku": "4940050|5|15",
+      "name": "VESTIDO BEGONIA",
+      "description": "",
+      "price": 18000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_722a8c2ffa96cd07-b8b26d7568deea12c117979589808718-1024-1024.jpg",
+      "sizes": [
+        "M"
+      ],
+      "colors": [
+        {
+          "name": "Blanco",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "Gris",
+          "hex": "#9e9e9e"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Vestidos y Monos"
+      ],
+      "url": "https://fressia.net/productos/vestido-begonia-7kq6z/",
+      "position": 9999
+    },
     {
       "id": "388991366",
       "sku": "2700470|10|29",
@@ -1357,22 +1455,12 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113654-ae0715780f2fff1dd217945966197717-1024-1024.jpg",
       "sizes": [
-        "1",
-        "2",
         "3"
       ],
       "colors": [
         {
           "name": "Bordo",
           "hex": "#7b1a2c"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         }
       ],
       "categories": [
@@ -1777,19 +1865,18 @@
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1781-35f638f438fc2236fb17913095150638-1024-1024.jpg",
       "sizes": [
-        "2",
         "4",
         "5",
         "6"
       ],
       "colors": [
         {
-          "name": "Fucsia",
+          "name": "Celeste",
           "hex": "#cccccc"
         },
         {
-          "name": "Negro",
-          "hex": "#1a1a1a"
+          "name": "Fucsia",
+          "hex": "#cccccc"
         }
       ],
       "categories": [
@@ -1823,9 +1910,7 @@
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1581-a2009dae593a464d3617913097984995-1024-1024.jpg",
       "sizes": [
-        "1",
-        "2",
-        "3"
+        "2"
       ],
       "colors": [
         {
@@ -2719,29 +2804,12 @@
       "price": 19800.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113685-47e665d74ba2cc1bce17949220456243-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "colors": [
         {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
           "name": "Mocca",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
-          "name": "Verde",
-          "hex": "#2e7d32"
         }
       ],
       "categories": [
@@ -3952,6 +4020,10 @@
         {
           "name": "Negro",
           "hex": "#1a1a1a"
+        },
+        {
+          "name": "Off White",
+          "hex": "#cccccc"
         }
       ],
       "categories": [
@@ -4595,17 +4667,8 @@
       "description": "Pantalón Murcia AM : elegancia y comodidad en una sola prenda. Este pantalón con lazo y cintura con volado está confeccionado en lino sastrero , una tela que combina resistencia y frescura, perfecta para quienes buscan una opción sofisticada y cómoda. Forma parte de la exclusiva línea Amor Mio , diseñada especialmente para adaptarse a talles grandes sin perder estilo ni calidad. Su diseño con cint",
       "price": 23000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28306-43954be26c4a3ee42417867103788510-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M",
-        "XL"
-      ],
-      "colors": [
-        {
-          "name": "Natural",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Amor mío",
         "Pantalones"
@@ -6054,22 +6117,12 @@
       "price": 10000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc3254-ffe7eb302ab7c2e8a517703960811005-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M",
         "XL"
       ],
       "colors": [
         {
           "name": "Beige",
           "hex": "#d4b896"
-        },
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
         },
         {
           "name": "Off White",
@@ -6092,24 +6145,8 @@
       "description": "Vestido Capri: frescura y estilo con m&aacute;xima comodidad Descubr&iacute; el Vestido Capri , una prenda dise&ntilde;ada para quienes buscan un look moderno y c&oacute;modo. Confeccionado en Morley con Lycra , este vestido mini ofrece una textura suave, el&aacute;stica y resistente que se adapta perfectamente a tu cuerpo. Su dise&ntilde;o se destaca por los vivos anchos que aportan un detalle vi",
       "price": 11000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc3157-f0f81e208fec4da54617703966989612-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Vestidos y Monos"
