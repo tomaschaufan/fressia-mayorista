@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T12:02:41.471524+00:00",
+  "updated_at": "2026-12-23T19:27:43.524618+00:00",
   "store_id": "5053574",
-  "count": 267,
+  "count": 269,
   "products": [
     {
-      "id": "389974350",
-      "sku": "2700450|10|29",
-      "name": "BIKINI WAVE",
+      "id": "390113372",
+      "sku": "2700440|10|29",
+      "name": "BIKINI JEWEY",
       "description": "",
       "price": 15000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/whatsapp-image-2026-12-15-at-12-32-44-pm-dec8963a631a7e1a2617979650163897-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_31a32b5cb2085faa-1-e015638e0a8e0b802217980381018930-1024-1024.jpg",
       "sizes": [
         "1",
         "2",
@@ -25,7 +25,84 @@
           "hex": "#1a1a1a"
         }
       ],
-      "categories": [],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-jewey-1n7n9/",
+      "position": 9999
+    },
+    {
+      "id": "390088815",
+      "sku": "2700480|10|29",
+      "name": "BIKINI VENUS",
+      "description": "",
+      "price": 15000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_23174dab33cf6d9a-10e2dc70e2a9726e8b17980282921065-1024-1024.jpg",
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
+      "url": "https://fressia.net/productos/bikini-venus-agxro/",
+      "position": 9999
+    },
+    {
+      "id": "389974350",
+      "sku": "2700450|10|29",
+      "name": "BIKINI WAVE",
+      "description": "",
+      "price": 15000.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/whatsapp-image-2026-12-15-at-12-32-44-pm-dec8963a631a7e1a2617979650163897-1024-1024.jpg",
+      "sizes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "colors": [
+        {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4e342e"
+        },
+        {
+          "name": "Fucsia",
+          "hex": "#cccccc"
+        },
+        {
+          "name": "Negro",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "categories": [
+        "Colección principal",
+        "Mallas"
+      ],
       "url": "https://fressia.net/productos/bikini-wave-v3yxz/",
       "position": 9999
     },
@@ -541,17 +618,8 @@
       "description": "",
       "price": 16000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_17945e64-bf7c-41f5-be6a-5cc3892c4c41_5053574_5545376-145b211e436dbbc94917960628054719-1024-1024.webp",
-      "sizes": [
-        "1",
-        "2",
-        "3"
-      ],
-      "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -1243,10 +1311,6 @@
           "hex": "#4e342e"
         },
         {
-          "name": "Mocca",
-          "hex": "#cccccc"
-        },
-        {
           "name": "Negro",
           "hex": "#1a1a1a"
         }
@@ -1863,7 +1927,7 @@
       "name": "BIKINI NIXIE",
       "description": "Bikini Nixie: estilo y comodidad con detalles únicos Descubrí el Bikini Nixie, compuesto por un corpiño triangulito para atar y una bombacha con tachas, confeccionados en suave microfibra. Esta combinación ofrece un ajuste personalizado gracias a sus tiras para anudar, que realzan tu figura y brindan libertad de movimiento. La microfibra utilizada garantiza una sensación liviana y cómoda, ideal pa",
       "price": 16000.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1781-35f638f438fc2236fb17913095150638-1024-1024.jpg",
+      "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/whatsapp-image-2026-11-17-at-10-56-55-am-ece1b7fe88897013ac17949238966374-1024-1024.jpg",
       "sizes": [
         "4",
         "5",
@@ -2005,7 +2069,8 @@
       "sizes": [
         "1",
         "2",
-        "3"
+        "3",
+        "4"
       ],
       "colors": [
         {
@@ -2494,10 +2559,6 @@
         {
           "name": "Blanco",
           "hex": "#ffffff"
-        },
-        {
-          "name": "Crudo",
-          "hex": "#cccccc"
         }
       ],
       "categories": [
@@ -3320,10 +3381,6 @@
           "hex": "#cccccc"
         },
         {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
           "name": "Rosa",
           "hex": "#e91e8c"
         }
@@ -3784,16 +3841,8 @@
       ],
       "colors": [
         {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
-        {
           "name": "Celeste",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
         },
         {
           "name": "Gris",
@@ -3852,24 +3901,8 @@
       "description": "Musculosa Gandia: elegancia y frescura en lino para tus días de verano La Musculosa Gandia es una prenda ideal para quienes buscan combinar estilo y comodidad. Confeccionada en lino, una tela natural y transpirable, ofrece una sensación fresca y liviana, perfecta para climas cálidos. Su diseño presenta un escote en V con breteles delicados, realzado con un detalle de flecos y tachas que le aporta ",
       "price": 29000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/gemini_generated_image_gdfl3zgdfl3zgdfl-30025b91d9639d076a17876013585662-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "CYBER FRESSIA",
         "Remeras y musculosas",
@@ -4713,20 +4746,12 @@
       ],
       "colors": [
         {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
           "name": "Blanco",
           "hex": "#ffffff"
         },
         {
           "name": "Celeste",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Gris",
-          "hex": "#9e9e9e"
         },
         {
           "name": "Negro",
@@ -4745,7 +4770,7 @@
       "sku": "2591374|5|156",
       "name": "REMERA MOANA",
       "description": "Remera Moana: comodidad y detalle en una prenda esencial Descubrí la Remera Moana , una remera sin mangas diseñada para ofrecer frescura y estilo en cada uso. Confeccionada en tela Jersey s-ly, garantiza una textura suave y ligera, perfecta para acompañarte durante todo el día. Su diseño destaca por el hot fix en las sisas , un detalle brillante que aporta un toque de sofisticación sin perder la s",
-      "price": 10000.0,
+      "price": 8000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm28743-256abdc060adc837de17867090348931-1024-1024.jpg",
       "sizes": [],
       "colors": [],
@@ -4929,20 +4954,8 @@
       "description": "Pantalón Menorca : el pantalón recto que combina estilo y funcionalidad para tu día a día. Diseñado con un práctico lazo y un elástico en la cintura, ofrece un ajuste cómodo y adaptable a diferentes tipos de cuerpo. Confeccionado en tela Retro Stripe , este pantalón aporta un toque vintage y sofisticado a tu look, ideal para quienes buscan una prenda versátil y moderna. Su corte recto garantiza un",
       "price": 22000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i114342-cf3d15e9e6a29cbb3d17948357449417-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Indigo",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Pantalones"
@@ -7580,25 +7593,8 @@
       "description": "Bikini Catrina: elegancia y comodidad en Morley 3D Descubr&iacute; la Bikini Catrina, parte de la exclusiva l&iacute;nea Amor Mio , confeccionada en tela Morley 3D que ofrece una textura suave, el&aacute;stica y con excelente recuperaci&oacute;n. Esta prenda es ideal para quienes buscan una combinaci&oacute;n perfecta entre estilo y confort en la playa o piscina. Su dise&ntilde;o cuidado realza la",
       "price": 18000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-09-0351828-59c50147ef131c8bc017576182160671-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M",
-        "XL"
-      ],
-      "colors": [
-        {
-          "name": "Naranja",
-          "hex": "#e64a19"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Verde",
-          "hex": "#2e7d32"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas",
@@ -7826,32 +7822,8 @@
       "description": "Musculosa Iris: comodidad y estilo en cada detalle Descubrí la Musculosa Iris , una prenda esencial para tu guardarropa que combina diseño y funcionalidad. Confeccionada en jersey algodón con lycra , esta musculosa ofrece una textura suave, flexible y transpirable, ideal para mantenerte cómoda durante todo el día. Su diseño con breteles finos realza la figura y aporta un toque femenino y versátil,",
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i114169-4be9dee3c3dbac886717948327819254-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
-          "name": "Rosa",
-          "hex": "#e91e8c"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Remeras y Musculosas"
