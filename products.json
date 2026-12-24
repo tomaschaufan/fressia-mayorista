@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:19:32.013503+00:00",
+  "updated_at": "2026-12-24T19:47:10.075555+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -2041,17 +2041,8 @@
       "description": "Bikini Nerissa: elegancia y comodidad en microfibra print Descubrí el Bikini Nerissa, un conjunto pensado para quienes buscan estilo y confort en cada detalle. Confeccionado en microfibra print , una tela suave, liviana y de secado rápido, que se adapta perfectamente a la piel y brinda una sensación fresca durante todo el día. El corpiño triangulito para atar ofrece un ajuste personalizado y cómod",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1601-0160b658c34faa6a6117913099956292-1024-1024.jpg",
-      "sizes": [
-        "1",
-        "2",
-        "3"
-      ],
-      "colors": [
-        {
-          "name": "Rayas",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -4075,24 +4066,8 @@
       "description": "Bombacho Girona: comodidad y estilo con un toque distintivo Descubrí el Bombacho Girona, un pantalón diseñado para quienes buscan una prenda cómoda y con personalidad. Confeccionado en lino, su tela liviana y fresca es ideal para los días cálidos y templados. Este pantalón bombacho se destaca por su cintura ancha con volado , que aporta un detalle femenino y a la vez moderno. Además, cuenta con un",
       "price": 45000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia32877-8e2e069a4cf95de22017897311582100-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "#d4b896"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Pantalones"
