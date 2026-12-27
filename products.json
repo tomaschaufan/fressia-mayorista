@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:16:18.289472+00:00",
+  "updated_at": "2026-12-27T15:52:59.412841+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -5630,15 +5630,8 @@
       "description": "Biker Motion: Comodidad y ajuste perfecto con doble cintura Descubr&iacute; el Biker Motion, confeccionado en microfibra de alta calidad que brinda una sensaci&oacute;n suave y liviana. Su dise&ntilde;o con cintura doble asegura un ajuste firme y c&oacute;modo, ideal para acompa&ntilde;ar tus movimientos sin restricciones. Esta prenda es perfecta para quienes buscan una opci&oacute;n vers&aacute;t",
       "price": 9000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia05marzo10814-2aa54f1f46ee7cb83217731629935134-1024-1024.jpg",
-      "sizes": [
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "CYBER FRESSIA",
         "Pantalones y faldas",
