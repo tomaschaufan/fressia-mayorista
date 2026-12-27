@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:52:59.412841+00:00",
+  "updated_at": "2026-12-27T20:23:47.191643+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -1972,15 +1972,8 @@
       "description": "Bikini Avery: estilo y comodidad en microfibra print Descubrí el Bikini Avery, un conjunto diseñado para quienes buscan combinar moda y funcionalidad. Está compuesto por un corpiño triangulito para atar y una bombacha para atar, confeccionados en microfibra con un atractivo print que aporta frescura y modernidad a tu look de playa o pileta. La microfibra garantiza una textura suave y un secado ráp",
       "price": 15000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-ecomm1581-a2009dae593a464d3617913097984995-1024-1024.jpg",
-      "sizes": [
-        "2"
-      ],
-      "colors": [
-        {
-          "name": "Rayas",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
@@ -6946,15 +6939,8 @@
       "description": "Tela: Morley 3d",
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-09-17-fressia00148-a915e5e987e3ba30fa17582136252556-1024-1024.jpg",
-      "sizes": [
-        "1"
-      ],
-      "colors": [
-        {
-          "name": "Naranja",
-          "hex": "#e64a19"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Mallas"
