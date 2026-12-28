@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:45:30.142657+00:00",
+  "updated_at": "2026-12-28T18:37:36.783245+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -45,10 +45,6 @@
         "3"
       ],
       "colors": [
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
         {
           "name": "Chocolate",
           "hex": "#4e342e"
@@ -791,10 +787,6 @@
       ],
       "colors": [
         {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
-        {
           "name": "Chocolate",
           "hex": "#4e342e"
         },
@@ -873,10 +865,6 @@
         {
           "name": "Celeste",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Rosa",
@@ -1207,20 +1195,8 @@
       ],
       "colors": [
         {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
-        {
           "name": "Celeste",
           "hex": "#cccccc"
-        },
-        {
-          "name": "Marron",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Negro",
-          "hex": "#1a1a1a"
         },
         {
           "name": "Rosa",
@@ -1633,15 +1609,8 @@
       "description": "Maxivestido Ovilia: elegancia y comodidad en Poplin Denim Confeccionado en tela Poplin Denim, el Maxivestido Ovilia ofrece una textura suave y resistente ideal para el uso diario. Su diseño con breteles para atar permite un ajuste personalizado, brindando comodidad y estilo en una sola prenda. Este maxivestido se destaca por su caída fluida y corte amplio, que facilita la movilidad y aporta frescu",
       "price": 25000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113877-923084db21d6cf191717948336219372-1024-1024.jpg",
-      "sizes": [
-        "L"
-      ],
-      "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Vestidos y Monos"
@@ -5485,15 +5454,8 @@
       "description": "Remera Argentina Box Fit: Confort y Estilo en Tela Jersey Flame Descubrí la Remera Argentina con corte Box Fit y manga corta, diseñada para quienes valoran la comodidad sin renunciar al estilo. Confeccionada en jersey flame , una tela suave y transpirable que ofrece una textura única y mayor durabilidad, ideal para el uso diario. Su diseño de corte recto proporciona un ajuste confortable y moderno",
       "price": 5000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/tmp_b64_c6b74779-e155-40ec-8785-9a15d6eeaf65_5053574_5545376-ae189117f7e00bdb1217822415098511-1024-1024.png",
-      "sizes": [
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "SALE",
         "ROJO  $5/6.000"
