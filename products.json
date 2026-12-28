@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:23:47.191643+00:00",
+  "updated_at": "2026-12-28T00:37:21.208184+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -959,10 +959,6 @@
         },
         {
           "name": "Fucsia",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Off White",
           "hex": "#cccccc"
         },
         {
