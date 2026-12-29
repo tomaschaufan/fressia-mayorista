@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:37:36.783245+00:00",
+  "updated_at": "2026-12-29T02:10:59.090333+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -2693,10 +2693,6 @@
         {
           "name": "Gris",
           "hex": "#9e9e9e"
-        },
-        {
-          "name": "Marron",
-          "hex": "#cccccc"
         },
         {
           "name": "Negro",
