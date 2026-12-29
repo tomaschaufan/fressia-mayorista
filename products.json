@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:28:46.150107+00:00",
+  "updated_at": "2026-12-29T18:31:43.013235+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -45,10 +45,6 @@
         "3"
       ],
       "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
         {
           "name": "Fucsia",
           "hex": "#cccccc"
@@ -224,14 +220,6 @@
         "3"
       ],
       "colors": [
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
         {
           "name": "Fucsia",
           "hex": "#cccccc"
@@ -862,10 +850,6 @@
         "XL"
       ],
       "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
         {
           "name": "Rosa",
           "hex": "#e91e8c"
@@ -1554,21 +1538,12 @@
       "price": 25000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113843-9daea25c396b0afbf817948334894424-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "colors": [
         {
-          "name": "Gris",
-          "hex": "#9e9e9e"
-        },
-        {
           "name": "Negro",
           "hex": "#1a1a1a"
-        },
-        {
-          "name": "Off White",
-          "hex": "#cccccc"
         }
       ],
       "categories": [
@@ -1628,14 +1603,9 @@
       "sizes": [
         "1",
         "2",
-        "4",
-        "6"
+        "4"
       ],
       "colors": [
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
         {
           "name": "Celeste",
           "hex": "#cccccc"
@@ -1769,28 +1739,8 @@
       "description": "Remera Mei: elegancia y comodidad en cada detalle Confeccionada en Morley rayado , la Remera Mei ofrece una textura suave y confortable ideal para el uso diario. Su diseño con escote cuadrado y manga japonesa aporta un toque de sofisticación que realza cualquier outfit sin perder frescura. Esta prenda combina perfectamente estilo y funcionalidad, gracias a su tela liviana que permite una excelente",
       "price": 8000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113796-e6406d1ef8673f24cb17949316814571-1024-1024.jpg",
-      "sizes": [
-        "L",
-        "M"
-      ],
-      "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Celeste/ Choco",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
-        {
-          "name": "Rosa",
-          "hex": "#e91e8c"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "Colección principal",
         "Remeras y Musculosas"
@@ -1898,10 +1848,6 @@
         "6"
       ],
       "colors": [
-        {
-          "name": "Celeste",
-          "hex": "#cccccc"
-        },
         {
           "name": "Fucsia",
           "hex": "#cccccc"
@@ -6718,8 +6664,7 @@
       "price": 12000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/2025-10-1557684-c8bc7dc53bcdb946bc17606218275469-1024-1024.jpg",
       "sizes": [
-        "1",
-        "2"
+        "1"
       ],
       "colors": [
         {
