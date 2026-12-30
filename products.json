@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:07:44.118289+00:00",
+  "updated_at": "2026-12-30T07:38:50.667051+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -2791,10 +2791,6 @@
         "M"
       ],
       "colors": [
-        {
-          "name": "Blanco",
-          "hex": "#ffffff"
-        },
         {
           "name": "Negro",
           "hex": "#1a1a1a"
