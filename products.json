@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:31:43.013235+00:00",
+  "updated_at": "2026-12-30T00:07:44.118289+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -1607,6 +1607,10 @@
       ],
       "colors": [
         {
+          "name": "Bordo",
+          "hex": "#7b1a2c"
+        },
+        {
           "name": "Celeste",
           "hex": "#cccccc"
         },
@@ -1756,9 +1760,14 @@
       "price": 27000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-12i113928-bfbd52e209cf02795417948343833498-1024-1024.jpg",
       "sizes": [
+        "L",
         "M"
       ],
       "colors": [
+        {
+          "name": "Azul",
+          "hex": "#1565c0"
+        },
         {
           "name": "Verde",
           "hex": "#2e7d32"
