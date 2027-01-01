@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:31:45.281632+00:00",
+  "updated_at": "2027-01-01T15:37:34.637068+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -1758,14 +1758,6 @@
         "M"
       ],
       "colors": [
-        {
-          "name": "Bordo",
-          "hex": "#7b1a2c"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4e342e"
-        },
         {
           "name": "Verde",
           "hex": "#2e7d32"
