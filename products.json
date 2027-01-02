@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:56:17.950863+00:00",
+  "updated_at": "2027-01-02T16:48:18.985725+00:00",
   "store_id": "5053574",
   "count": 269,
   "products": [
@@ -1664,8 +1664,7 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/amor-mio5554-a0588d6caf3d47f15f17957804965455-1024-1024.jpg",
       "sizes": [
         "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
         {
@@ -3214,9 +3213,7 @@
       "price": 11000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc7308-8b80dbe55f6d58089317895728958985-1024-1024.jpg",
       "sizes": [
-        "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
         {
@@ -4027,7 +4024,6 @@
       "price": 10500.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/_dsc7005-a3a13284f35f2f96a217895762294900-1024-1024.jpg",
       "sizes": [
-        "L",
         "M",
         "XL"
       ],
@@ -4339,10 +4335,6 @@
       "colors": [
         {
           "name": "Amarillo",
-          "hex": "#cccccc"
-        },
-        {
-          "name": "Celeste",
           "hex": "#cccccc"
         },
         {
@@ -5757,8 +5749,7 @@
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/fressia-19-0313050-3a34cea06995e1a7e117744457536218-1024-1024.jpg",
       "sizes": [
         "L",
-        "M",
-        "XL"
+        "M"
       ],
       "colors": [
         {
@@ -6586,15 +6577,8 @@
       "description": "Musculosa con vivos anchos: comodidad y estilo en tela bambula de punto rayada Sum&aacute; a tu guardarropa la Musculosa con vivos anchos , una prenda dise&ntilde;ada para brindar frescura y comodidad durante todo el d&iacute;a. Confeccionada en bambula de punto rayada, esta musculosa ofrece una textura suave y liviana que permite una excelente transpiraci&oacute;n, ideal para climas c&aacute;lido",
       "price": 8000.0,
       "image": "https://acdn-us.mitiendanube.com/stores/005/053/574/products/sesion-sin-titulo58626-2d54b992f83a84b8d917618316873165-1024-1024.jpg",
-      "sizes": [
-        "L"
-      ],
-      "colors": [
-        {
-          "name": "Rojo",
-          "hex": "#d32f2f"
-        }
-      ],
+      "sizes": [],
+      "colors": [],
       "categories": [
         "CYBER FRESSIA",
         "Remeras y musculosas",
